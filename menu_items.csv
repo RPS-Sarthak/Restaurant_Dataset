@@ -1,0 +1,55 @@
+item_id,item_name,category,sub_category,price,cost_price,calories,is_available,launch_date
+ITEM0001,,Starters,,92.38,27.49,716.0,1,2019-06-14
+ITEM0002,Chicken Wings,Starters,None,654.06,196.95,-50.0,1,2022-08-27
+ITEM0003,Veg Spring Roll,Starters,Non-Veg,440.23,209.27,0.0,1,2019-03-26
+ITEM0004,Fish Fry,Starters,Veg,513.46,170.31,-50.0,1,2020-04-18
+ITEM0005,Hara Bhara Kabab,Starters,,189.47,98.65,,TRUE,2015-07-20
+ITEM0006,Seekh Kebab,Starters,veg,223.57,90.65,0.0,1,2021-07-17
+ITEM0007,Bruschetta,Starters,NON-VEG,757.91,363.48,,,2019-10-15
+ITEM0008,Garlic Bread,Starters,veg,575.43,287.26,0.0,1,2022-05-29
+ITEM0009,Stuffed Mushrooms,Starters,None,630.89,265.82,434.0,TRUE,2022-11-08
+ITEM0010,Onion Rings,Starters,,223.61,89.04,0.0,1,2016-10-30
+ITEM0011,Butter Chicken,Mains,None,367.03,165.26,145.0,No,2017-03-16
+ITEM0012,paneer butter masala,  Mains,,139.88,49.73,1033.0,1,00/00/0000
+ITEM0013,Biryani,Mains,Non-Veg,569.93,260.39,,No,08-02-2021
+ITEM0014,DAL MAKHANI,Mains,Vegan ,679.95,233.63,,1,2015-07-04
+ITEM0015,Fish Curry,Mains,Veg,230.59,127.41,472.0,1,2020-10-25
+ITEM0016,Mutton Rogan Josh,Mains,Vegan,407.62,224.51,-50.0,1,2016-01-24
+ITEM0017,Veg Fried Rice,Mains,Vegan,297.01,120.3,167.0,0,2019-01-19
+ITEM0018,Chicken Fried Rice,mains,NON-VEG,499.64,174.5,0.0,1,2021-11-03
+ITEM0019,Pasta Arrabbiata,Mains,VEG,372.26,192.23,589.0,0,2017/11/16
+ITEM0020,Margherita Pizza,mains,veg,373.42,201.9,-50.0,No,2021-09-10
+ITEM0021,BBQ Chicken Pizza,Mains,None,216.95,70.87,366.0,1,2021-09-07
+ITEM0022,Grilled Fish,Mains,NON-VEG,450.68,261.74,969.0,1,19-05-2022
+ITEM0023,Lamb Chops,Mains,None,382.46,141.65,992.0,Yes,2022-02-28
+ITEM0024,Palak Paneer,Mains,veg,196.5,67.92,,1,2022-07-03
+ITEM0025,Gulab Jamun,Desserts,VEG,777.85,,844.0,Yes,2017-10-17
+ITEM0026,Rasgulla,,Veg,463.46,,737.0,TRUE,2022-10-09
+ITEM0027,Chocolate Brownie,desserts,veg,428.86,142.61,929.0,Yes,2017-11-17
+ITEM0028,Ice Cream,Desserts,Vegan,379.24,220.15,1011.0,0,2022-04-10
+ITEM0029,Kheer,Desserts,,292.38,125.17,,Yes,2016-06-01
+ITEM0030,Tiramisu,Desserts,NON-VEG,781.58,266.66,97.0,1,2017-10-30
+ITEM0031,Cheesecake,Desserts,Non-Veg,651.41,268.37,0.0,No,2017-01-19
+ITEM0032,Mango Sorbet,Desserts,veg,459.41,-251.92,,,2022-10-14
+ITEM0033,Jalebi,Desserts,,361.13,123.18,485.0,,2017-12-31
+ITEM0034,Panna Cotta,Desserts,veg,661.7,220.49,858.0,No,2018-07-05
+ITEM0035,  Mango Lassi,beverages,VEG,787.37,,249.0,1,2022-02-06
+ITEM0036,Cold Coffee,Beverages,NON-VEG,103.5,53.22,,Yes,2017-07-20
+ITEM0037,Fresh Lime Soda,Beverages,NON-VEG,302.41,145.88,1030.0,TRUE,2022-06-16
+ITEM0038,Masala Chai,Beverages,,631.67,352.95,699.0,1,2022-03-01
+ITEM0039,Green Tea,Beverages,Non-Veg,196.35,86.28,608.0,1,2018-03-25
+ITEM0040,Watermelon Juice,Beverages,NON-VEG,213.86,104.86,0.0,Yes,2021-07-09
+ITEM0041,Mojito,Beverages,veg,619.05,,-50.0,1,2018-03-09
+ITEM0042,Cold Brew,Beverages,,177.6,69.2,971.0,TRUE,2019-05-19
+ITEM0043,Strawberry Milkshake,  Beverages,VEG,571.96,174.61,976.0,,2021-07-18
+ITEM0044,Buttermilk,Beverages,,397.14,155.31,794.0,1,2020-07-21
+ITEM0045,French Fries,Snacks,,-423.51,231.34,1090.0,1,2016-01-30
+ITEM0046,  Pav Bhaji,Snacks,Vegan,640.49,280.03,-50.0,,2021-03-13
+ITEM0047,Samosa,Snacks,Non-Veg,674.39,269.19,-50.0,,2015-11-06
+ITEM0048,Vada Pav,Snacks,Vegan ,591.78,179.81,543.0,1,2022-08-07
+ITEM0049,Aloo Tikki,Snacks,veg,204.16,116.2,-50.0,1,2015-01-21
+ITEM0050,Nachos,Snacks,,353.71,110.46,,1,2016-12-15
+ITEM0051,Cheese Toast,Snacks,veg,431.19,214.17,,1,2015-06-01
+ITEM0052,Club Sandwich,Snacks,Vegan ,520.34,184.58,,1,2018-07-14
+ITEM0053,Loaded Fries,Snacks,Veg,422.62,247.95,231.0,TRUE,2015-07-26
+ITEM0054,Corn Chaat,Snacks,None,299.43,,,1,2022-04-11

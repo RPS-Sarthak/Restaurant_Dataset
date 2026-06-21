@@ -1,0 +1,51 @@
+outlet_id,city,address,region,outlet_type,opened_date,seating_capacity,manager_name,is_active
+OUT001,Bangalore,"101, Indiranagar",West,MALL,2017-02-25,200.0,G. Sharma,1
+OUT002,Delhi,"298, Saket Road",Central,Cloud Kitchen,2021-12-23,,V. Verma,Yes
+OUT003,Chennai,"54, Anna Salai",,,2019-12-26,0.0,N. Patel,
+OUT004,Ahmedabad,"322, Vastrapur Road",West,Mall,2018-05-14,100.0,K. Nair,1
+OUT005,Mumbai,"189, SV Road",Central,Cloud Kitchen,2017-03-07,40.0,D. Patel,Yes
+OUT006,Pune,"350, Baner Road",North,Mall,2019-11-15,60.0,B. Reddy,1
+OUT007,,"379, Main Road",South,,2020-05-22,120.0,D. Singh,1
+OUT008,Chennai,"66, Velachery Road",West,Mall,2016-04-09,-1.0,K. Patel,1
+OUT009,Bangalore,"233, Brigade Road",North,,2017-11-09,-1.0,N. Mehta,0
+OUT010,Pune,"325, MG Road",South,Mall,2016-09-23,200.0,A. Gupta,1
+OUT011,Lucknow,"399, Hazratganj",West,standalone,2017-05-19,,V. Singh,TRUE
+OUT012,Hyderabad,"1, Ameerpet",North,standalone,2017-09-17,200.0,K. Patel,1
+OUT013,PUNE,"269, Baner Road",North,standalone,2018-06-29,100.0,K. Gupta,No
+OUT014,BANGALORE,"145, Indiranagar",West,Cloud Kitchen,2022-02-22,,A. Gupta,1
+OUT015,Mumbai,"408, MG Road",East,,2020-09-26,-1.0,L. Sharma,1
+OUT016,kolkata,"167, Salt Lake",East,Standalone,2016-03-01,-1.0,A. Sharma,
+OUT017,Hyderabad,"358, Madhapur",East,Drive-thru,2022-11-17,,A. Kumar,Yes
+OUT018,Pune,"23, MG Road",West,,2022-01-09,,M. Singh,Yes
+OUT019,Delhi,"254, Saket Road",South,Cloud Kitchen,2015-04-11,200.0,S. Mehta,
+OUT020,Pune,"417, MG Road",North,MALL,2020-12-15,80.0,M. Joshi,FALSE
+OUT021,Jaipur,"77, Tonk Road",,Drive-thru,2019-03-06,120.0,A. Patel,1
+OUT022,Jaipur,"390, Malviya Nagar",South,,2022-02-19,-1.0,L. Reddy,FALSE
+OUT023,Hyderabad,"467, Madhapur",South,,2015-11-06,,M. Sharma,1
+OUT024,Kolkata,"192, Camac Street",north,,2022-12-14,40.0,K. Verma,1
+OUT025,Chennai,"367, T Nagar Road",Central,standalone,00/00/0000,,M. Joshi,No
+OUT026,Pune,"97, Koregaon Park",East,Mall,2016-11-26,150.0,R. Verma,
+OUT027,Hyderabad,"436, Ameerpet",south,MALL,2016-01-24,60.0,K. Joshi,1
+OUT028,Mumbai,"460, Linking Road",South,Mall,2021-10-15,100.0,G. Singh,1
+OUT029,Pune,"430, MG Road",South,Drive-thru,2018-11-04,40.0,,TRUE
+OUT030,Kolkata,"212, Park Street",North,MALL,2015-08-24,0.0,P. Kumar,0
+OUT031,Kolkata,"404, Salt Lake",West,Cloud Kitchen,2021-08-25,120.0,S. Nair,1
+OUT032,Lucknow,"189, Hazratganj",,Drive-thru,2021-10-20,60.0,S. Joshi,No
+OUT033,Kolkata,"324, Salt Lake",WEST,,2021-12-14,0.0,G. Patel,1
+OUT034,Ahmedabad,"389, Drive-in Road",South,Mall,2019-12-10,60.0,G. Patel,TRUE
+OUT035,Ahmedabad,"323, SG Highway",Central,Standalone,2021-02-25,200.0,V. Verma,1
+OUT036,Hyderabad,"13, Banjara Hills",South,,2022-11-24,,M. Nair,1
+OUT037,Kolkata,"314, Park Street",North,Drive-thru,21-01-2017,60.0,P. Verma,1
+OUT038,Kolkata,"236, Ballygunge",South,Cloud Kitchen,2019-11-30,100.0,G. Singh,1
+OUT039,Hyderabad,"406, Jubilee Hills",North,,2017-02-13,80.0,P. Sharma,1
+OUT040,Chennai,"296, Adyar Marg",East,Mall,2020-01-23,80.0,S. Kumar,No
+OUT041,Lucknow,"192, Hazratganj",East,standalone,2018-11-25,-1.0,D. Nair,1
+OUT042,Kolkata,"401, Camac Street",North,MALL,2020-10-12,200.0,D. Mehta,1
+OUT043,Hyderabad,"413, Hitech City Road",East,Mall,2015-01-14,40.0,S. Sharma,1
+OUT044,,"272, Main Road",West,,2020-01-26,80.0,B. Sharma,
+OUT045,Delhi,"356, Rohini Marg",South,MALL,2017-04-14,120.0,S. Kumar,No
+OUT046,KOLKATA,"165, Salt Lake",,Drive-thru,2015-11-08,-1.0,R. Gupta,TRUE
+OUT047,Bangalore,"470, Whitefield Road",North,Drive-thru,2019-04-06,40.0,A. Patel,FALSE
+OUT048,Kolkata,"422, Salt Lake",Central,MALL,2022-09-08,150.0,G. Reddy,1
+OUT049,Chennai,"471, Adyar Marg",East,MALL,2017-11-09,,L. Sharma,FALSE
+OUT050,Lucknow,"89, Gomti Nagar",Central,standalone,22-01-2022,200.0,P. Kumar,1
